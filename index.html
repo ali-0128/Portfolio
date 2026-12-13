@@ -4,11 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ali Rabie | Data Analyst Portfolio</title>
-  <meta name="description" content="Modern one-page portfolio for Ali Rabie Mahmoud, a data analyst specializing in Python, SQL, Power BI, Tableau, and business analytics." />
+  <meta name="description" content="Portfolio of Ali Rabie, a Cairo-based data analyst building analytics solutions with Power BI, SQL Server, Python, Excel, and Tableau across e-commerce, HR, marketing, telecom, and fintech." />
+  <meta name="theme-color" content="#090b12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ali Rabie | Data Analyst Portfolio" />
+  <meta property="og:description" content="End-to-end analytics projects using Power BI, SQL Server, Python, Excel, and Tableau." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Google Analytics -->
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9CYF0XS2MK"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -19,6 +23,8 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <div class="bg-orb orb-1"></div>
   <div class="bg-orb orb-2"></div>
   <div class="bg-grid"></div>
@@ -26,8 +32,8 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#home">Ali Rabie</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-      <nav class="nav" id="siteNav">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="siteNav" aria-expanded="false">☰</button>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -39,14 +45,14 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section id="home" class="hero section">
       <div class="container hero-grid">
         <div>
-          <img src="assets/Profile.jpeg" alt="Ali Rabie Mahmoud" class="profile-photo" />
+          <img src="assets/Profile.jpeg" alt="Ali Rabie Mahmoud" class="profile-photo" width="120" height="120" />
           <p class="eyebrow">Data Analyst Portfolio</p>
-          <h1>Ali Rabie </h1>
-          <p class="hero-subtitle">Data Analyst with 2 years of hands-on experience delivering end-to-end analytics solutions using Power BI, Excel, SQL Server, and Python across fintech, e-commerce, HR, marketing, telecom, and finanial.</p>
+          <h1>Ali Rabie</h1>
+          <p class="hero-subtitle">Data Analyst with 1.5+ years of hands-on experience delivering end-to-end analytics solutions using Power BI, Excel, SQL Server, and Python across fintech, e-commerce, HR, marketing, and telecom.</p>
           <p class="hero-text">
             Built analytics projects that identified 207% YoY growth, uncovered $1.67M in churn risk, analyzed 196K startups across 175 countries, and transformed complex data into actionable business insights.
           </p>
@@ -58,8 +64,8 @@
             <span>📍 Cairo, Egypt</span>
             <a href="mailto:alirabie0128@gmail.com">✉️ alirabie0128@gmail.com</a>
             <a href="tel:+201129240415">📞 +20 112 924 0415</a>
-            <a href="https://www.linkedin.com/in/alirabie0128/" target="_blank" rel="noreferrer">🔗 linkedin.com/in/alirabie0128</a>
-            <a href="https://github.com/ali-0128" target="_blank" rel="noreferrer">💻 github.com/ali-0128</a>
+            <a href="https://www.linkedin.com/in/alirabie0128/" target="_blank" rel="noopener noreferrer">🔗 linkedin.com/in/alirabie0128</a>
+            <a href="https://github.com/ali-0128" target="_blank" rel="noopener noreferrer">💻 github.com/ali-0128</a>
           </div>
         </div>
         <div class="hero-panel glass-card">
@@ -96,7 +102,11 @@
           <h2>Business-minded analytics with a statistical foundation</h2>
         </div>
         <p class="lead">
-          Data Analyst with 2 years of hands-on experience turning raw data into decisions using Power BI, Excel, Tableau, SQL Server, and Python. Built 15+ end-to-end projects across fintech, e-commerce, and sales
+          Data Analyst with 1.5+ years of hands-on experience turning raw data into decisions using Power BI, Excel, Tableau, SQL Server, and Python. I have built 15+ end-to-end projects across fintech, e-commerce, HR, telecom, and sales, covering data cleaning, relational modeling, dashboards, and business storytelling.
+        </p>
+        <p class="lead">
+          My background in Educational Psychology &amp; Statistics gives me a solid base in regression, hypothesis testing, and cohort and retention analysis, which I apply to questions like who the best customers are, who is likely to leave, and what drives growth.
+        </p>
       </div>
     </section>
 
@@ -108,19 +118,19 @@
         </div>
         <div class="skill-grid">
           <article class="skill-card glass-card">
-            <h3>Programming & Databases</h3>
+            <h3>Programming &amp; Databases</h3>
             <div class="tags">
               <span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span><span>Statsmodels</span><span>SQL Server</span><span>CTEs</span><span>Window Functions</span>
             </div>
           </article>
           <article class="skill-card glass-card">
-            <h3>BI & Visualization</h3>
+            <h3>BI &amp; Visualization</h3>
             <div class="tags">
               <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Tableau</span><span>Excel</span><span>PivotTables</span><span>Looker Studio</span><span>Dashboard Design</span>
             </div>
           </article>
           <article class="skill-card glass-card">
-            <h3>Analytics & Statistics</h3>
+            <h3>Analytics &amp; Statistics</h3>
             <div class="tags">
               <span>EDA</span><span>Regression Analysis</span><span>Hypothesis Testing</span><span>Descriptive Statistics</span><span>Inferential Statistics</span><span>RFM</span><span>CLV</span><span>Churn Analysis</span><span>Cohort Analysis</span><span>A/B Testing</span><span>ROI</span><span>Retention</span>
             </div>
@@ -142,17 +152,19 @@
           <h2>Analytics projects focused on solving real business problems through data, visualization, and storytelling.</h2>
         </div>
         <div class="project-grid">
+
           <article class="project-card glass-card">
             <div class="project-top"><span class="project-type">Python · SQL · Power BI</span></div>
             <h3>Crunchbase Startup Ecosystem Analytics</h3>
             <p>Built an end-to-end analytics pipeline for Crunchbase 2013 startup data, combining Python cleaning, SQL Server modeling, and Power BI dashboarding to reveal funding trends, exit outcomes, and geographic opportunity.</p>
-            <img 
-              src="assets/Startup_Ecosesytem.png" 
-              alt="Crunchbase Dashboard Preview" 
+            <img
+              src="assets/Startup_Ecosesytem.png"
+              alt="Crunchbase Startup Ecosystem dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics"><span>1.45M+ records</span><span>52K funding rounds</span><span>$419.7B total funding</span></div>
-            <a href="https://github.com/ali-0128/startup-ecosystem-analytics" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/startup-ecosystem-analytics" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
 
           <article class="project-card glass-card">
@@ -161,37 +173,40 @@
             <p>Built a 7-page interactive customer analytics platform entirely in Excel on 120K transactions and 80K sessions, combining RFM segmentation, cohort retention, and funnel analysis to show that Champions are 27% of customers but drive 48% of revenue.</p>
             <img
               src="assets/executive-overview.png"
-              alt="Customer 360 Analytics Dashboard Preview"
+              alt="Customer 360 Analytics executive overview dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics"><span>$5.4M revenue</span><span>48% from Champions</span><span>91.6% retention</span></div>
-            <a href="https://github.com/ali-0128/E-Commerce-Customer-360-Analytics-Platform" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/E-Commerce-Customer-360-Analytics-Platform" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
-          
+
           <article class="project-card glass-card">
             <div class="project-top"><span class="project-type">Python · SQL · Power BI</span></div>
             <h3>Olist E-commerce Analytics</h3>
             <p>Built an end-to-end analytics pipeline on 100K+ Brazilian marketplace orders, combining Python cleaning, SQL modeling, and Power BI dashboards to reveal 207% YoY growth and revenue risk from churn.</p>
-            <img 
-              src="assets/E-Comerce.png" 
-              alt="E-Comerce Dashboard Preview" 
+            <img
+              src="assets/E-Comerce.png"
+              alt="Olist e-commerce dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics"><span>100K+ orders</span><span>207% YoY</span><span>R$1M+ churn risk</span></div>
-            <a href="https://github.com/ali-0128/olist-ecommerce-analytics" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/olist-ecommerce-analytics" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
 
           <article class="project-card glass-card">
             <div class="project-top"><span class="project-type">Power BI · Marketing Analytics</span></div>
             <h3>Marketing Campaign Performance Dashboard</h3>
             <p>Designed a Power BI dashboard to connect campaign spend with revenue outcomes, highlight negative ROI initiatives, and prioritize the most profitable marketing channels.</p>
-            <img 
-              src="assets/Marketing_Campaign_Dashboard.png" 
-              alt="Marketing Campaign Dashboard Preview" 
+            <img
+              src="assets/Marketing_Campaign_Dashboard.png"
+              alt="Marketing campaign performance dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics"><span>ROI optimization</span><span>Channel analysis</span><span>Conversion tracking</span></div>
-            <a href="https://github.com/ali-0128/marketing-campaign-performance-dashboard" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/marketing-campaign-performance-dashboard" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
 
           <article class="project-card glass-card">
@@ -199,9 +214,10 @@
             <h3>HR Performance Analytics Dashboard</h3>
             <p>Developed a Tableau dashboard to identify employee attrition patterns, evaluate performance drivers, uncover compensation gaps, and connect workforce metrics with business outcomes across 150 retail stores.</p>
             <img
-              src="assets/attrition.png" 
-              alt="HR Performance Analytics Dashboard Preview"
+              src="assets/attrition.png"
+              alt="HR performance analytics dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics">
               <span>497K+ Records</span>
@@ -209,37 +225,37 @@
               <span>Performance Drivers</span>
               <span>Business Impact</span>
             </div>
-            <a href="https://github.com/ali-0128/HR-Performance-Analytics-Tableau" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/HR-Performance-Analytics-Tableau" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
 
-          
           <article class="project-card glass-card">
             <div class="project-top"><span class="project-type">Excel · Analytics Dashboard</span></div>
-            <h3>Telecom Customer Churn & Call Center Analysis</h3>
+            <h3>Telecom Customer Churn &amp; Call Center Analysis</h3>
             <p>Analyzed customer churn patterns and call center performance to identify at-risk customer segments, contract-related churn patterns, and service issues affecting retention decisions.</p>
-            <img 
-              src="assets/churn_dashboard.png" 
-              alt="Telecom Dashboard Preview" 
+            <img
+              src="assets/churn_dashboard.png"
+              alt="Telecom churn and call center dashboard preview"
               class="project-preview"
+              loading="lazy"
             />
             <div class="project-metrics"><span>7,043 customers</span><span>42.7% churn in month-to-month</span><span>$1.67M risk</span></div>
-            <a href="https://github.com/ali-0128/telecom-customer-churn-callcenter-analysis" target="_blank" rel="noreferrer">View repository ↗</a>
+            <a href="https://github.com/ali-0128/telecom-customer-churn-callcenter-analysis" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
-          
 
           <article class="project-card glass-card">
             <div class="project-top"><span class="project-type">Python · Quantitative Finance</span></div>
-            <h3>Stock Performance & Risk Analysis</h3>
-            <p>Quantitative analysis of major tech stocks (AAPL, MSFT, TSLA) vs. Gold and S&P 500 using OLS regression, Bollinger Bands, and correlation analysis to profile risk-return tradeoffs.</p>
+            <h3>Stock Performance &amp; Risk Analysis</h3>
+            <p>Quantitative analysis of major tech stocks (AAPL, MSFT, TSLA) vs. Gold and S&amp;P 500 using OLS regression, Bollinger Bands, and correlation analysis to profile risk-return tradeoffs.</p>
             <img
               src="assets/stocks.png"
-              alt="Stock Risk Analysis Preview"
+              alt="Stock performance and risk analysis preview"
               class="project-preview"
+              loading="lazy"
             />
-            <div class="project-metrics"><span>1,292 trading days</span><span>TSLA +1,078%</span><span>Beta & Volatility</span></div>
-            <a href="https://github.com/ali-0128/stock-performance-risk-analysis" target="_blank" rel="noreferrer">View repository ↗</a>
+            <div class="project-metrics"><span>1,292 trading days</span><span>TSLA +1,078%</span><span>Beta &amp; Volatility</span></div>
+            <a href="https://github.com/ali-0128/stock-performance-risk-analysis" target="_blank" rel="noopener noreferrer">View repository ↗</a>
           </article>
-          
+
         </div>
       </div>
     </section>
@@ -251,39 +267,42 @@
           <h2>Hands-on experience delivering analytics, business intelligence, and dashboard solutions across freelance projects and professional training.</h2>
         </div>
         <div class="timeline">
+
+          <!-- Check: LinkedIn shows this role starting Jul 2025. Make both places match. -->
           <article class="timeline-item glass-card">
             <div class="timeline-date">May 2025 – Present</div>
             <h3>Data Analyst · Freelance</h3>
             <ul class="timeline-list">
-              <li>Delivered data analytics services for remote clients, including data cleaning, sales performance analysis, inventory analysis, and KPI development.
-              </li>
-              <li>Designed and automated Excel-based data entry and reporting systems that organize business data, streamline workflows, and improve reporting efficiency.
-              </li>
+              <li>Delivered data analytics services for remote clients, including data cleaning, sales performance analysis, inventory analysis, and KPI development.</li>
+              <li>Designed and automated Excel-based data entry and reporting systems that organize business data, streamline workflows, and improve reporting efficiency.</li>
               <li>Developed interactive dashboards and performance reports using Excel, Power Query, PivotTables, and advanced formulas to support business decision-making.
                 <span class="timeline-tools">Excel · Power Query · PivotTables · Advanced Formulas · KPI Dashboards</span>
               </li>
-              </ul>
-            <li>
+            </ul>
+          </article>
+
+          <article class="timeline-item glass-card">
+            <div class="timeline-date">Jul 2026 – Sep 2026</div>
             <h3>Business Analytics Intern · Auspify Technologies</h3>
             <ul class="timeline-list">
-              <li>Delivered 6 structured business analytics tasks for a remote team, covering audience segmentation, market performance analysis, and KPI development.
-              </li>
+              <li>Delivered 6 structured business analytics tasks for a remote team, covering audience segmentation, market performance analysis, and KPI development.</li>
               <li>Built interactive Power BI and Excel dashboards to present the findings.
-              <span class="timeline-tools">Power BI · Excel · Customer Segmentation · KPI Development · Dashboards</span>
-            </li>
+                <span class="timeline-tools">Power BI · Excel · Customer Segmentation · KPI Development · Dashboards</span>
+              </li>
             </ul>
+          </article>
+
           <article class="timeline-item glass-card">
             <div class="timeline-date">Mar 2026 – May 2026</div>
             <h3>Data Analytics Intern — National Telecommunication Institute (NTI)</h3>
             <ul class="timeline-list">
               <li>Completed a 3-month Data Analytics internship focused on SQL Server, Python, Power BI, Tableau, Excel, and Business Analytics using real-world business datasets.</li>
-              <li>Built an end-to-end analytics pipeline on 1.45M+ records across 11 related tables</li> 
-              <li>performing data cleaning, transformation, exploratory data analysis, relational data modeling, and dashboard development.</li>
-              <li>
+              <li>Built an end-to-end analytics pipeline on 1.45M+ records across 11 related tables, performing data cleaning, transformation, exploratory data analysis, relational data modeling, and dashboard development.
                 <span class="timeline-tools">Python (Pandas) · SQL Server (Relational Data Modeling, Joins, Aggregations) · Power BI (Power Query · Data Modeling · DAX)</span>
               </li>
             </ul>
           </article>
+
         </div>
       </div>
     </section>
@@ -298,7 +317,7 @@
 
           <article class="cert-card glass-card">
             <div class="cert-img-wrap">
-              <img src="assets/ITIDA.jpg" alt="ITIDA Data Analysis Track" class="cert-img" />
+              <img src="assets/ITIDA.jpg" alt="ITIDA Data Analysis Track certificate" class="cert-img" loading="lazy" />
             </div>
             <div class="cert-info">
               <span class="cert-issuer">ITIDA — Information Technology Industry Development Agency</span>
@@ -306,10 +325,10 @@
               <span class="cert-date">Feb 2026 · 3 Months</span>
             </div>
           </article>
-          
+
           <article class="cert-card glass-card">
             <div class="cert-img-wrap">
-              <img src="assets/FreeCode.png" alt="Data Analysis with Python – freeCodeCamp" class="cert-img" />
+              <img src="assets/FreeCode.png" alt="Data Analysis with Python certificate from freeCodeCamp" class="cert-img" loading="lazy" />
             </div>
             <div class="cert-info">
               <span class="cert-issuer">freeCodeCamp</span>
@@ -320,7 +339,7 @@
 
           <article class="cert-card glass-card">
             <div class="cert-img-wrap">
-              <img src="assets/DataCamp.png" alt="Data Literacy Professional Certificate – DataCamp" class="cert-img" />
+              <img src="assets/DataCamp.png" alt="Data Literacy Professional Certificate from DataCamp" class="cert-img" loading="lazy" />
             </div>
             <div class="cert-info">
               <span class="cert-issuer">DataCamp</span>
@@ -331,7 +350,7 @@
 
           <article class="cert-card glass-card">
             <div class="cert-img-wrap">
-              <img src="assets/DataSience.png" alt="Building Business Reports Using Power BI – 365 Data Science" class="cert-img" />
+              <img src="assets/DataSience.png" alt="Building Business Reports Using Power BI certificate from 365 Data Science" class="cert-img" loading="lazy" />
             </div>
             <div class="cert-info">
               <span class="cert-issuer">365 Data Science</span>
@@ -342,7 +361,7 @@
 
           <article class="cert-card glass-card">
             <div class="cert-img-wrap">
-              <img src="assets/MavenAnalytics.png" alt="Thinking Like an Analyst – Maven Analytics" class="cert-img" />
+              <img src="assets/MavenAnalytics.png" alt="Thinking Like an Analyst certificate from Maven Analytics" class="cert-img" loading="lazy" />
             </div>
             <div class="cert-info">
               <span class="cert-issuer">Maven Analytics</span>
@@ -362,7 +381,7 @@
             <p class="eyebrow">Education</p>
             <h2>Academic background</h2>
           </div>
-          <h3>Bachelor of Educational Psychology & Statistics</h3>
+          <h3>Bachelor of Educational Psychology &amp; Statistics</h3>
           <p>Al-Azhar University, Cairo</p>
           <p>Sep 2019 – Aug 2023</p>
         </div>
@@ -392,8 +411,8 @@
         </div>
         <div class="contact-actions">
           <a class="btn btn-primary" href="mailto:alirabie0128@gmail.com">Email Me</a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/alirabie0128/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
-          <a class="btn btn-secondary" href="https://github.com/ali-0128" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/alirabie0128/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+          <a class="btn btn-secondary" href="https://github.com/ali-0128" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
           <a class="btn btn-secondary" href="Ali_Rabie_Data_Analyst_CV.pdf" download>Download CV</a>
         </div>
       </div>
@@ -402,7 +421,7 @@
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <span>© <span id="year"></span> Ali Rabie </span>
+      <span>© <span id="year"></span> Ali Rabie</span>
       <span>Built for GitHub Pages</span>
     </div>
   </footer>
